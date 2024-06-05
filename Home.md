@@ -6,5 +6,8 @@ Thank you for your interest in contributing to Pop-CLI!
 
 Whether you're commenting on issues, triaging, reviewing, or submitting Pull Requests, all contributions are appreciated. Our goal is to create a lively and inclusive ecosystem of partners, core contributors, and community members that reaches beyond the main POP-CLI GitHub repository.
 
-To learn more about Pop CLI, please check out our documentation:
-[Pop CLI Docs](https://learn.onpop.io/v/cli)
+To learn more about how to contribute check out the Contributing section on the [Pop CLI docs website](https://learn.onpop.io/v/smart-contracts/welcome/how-to-contribute):
+
+# Tutorials
+* [Installing Pop CLI](https://learn.onpop.io/v/smart-contracts/welcome/installing-pop-cli)
+* [Your first ink! smart contract](https://learn.onpop.io/v/smart-contracts/tutorials/your-first-ink-smart-contract)
