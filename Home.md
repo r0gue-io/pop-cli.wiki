@@ -4,7 +4,7 @@
 
 Thank you for your interest in contributing to the Pop CLI Wiki!
 
-Whether you're commenting on issues, triaging, reviewing, or submitting Pull Requests, all contributions are appreciated. Our goal is to create a lively and inclusive ecosystem of partners, core contributors, and community members that reaches beyond the main POP-CLI GitHub repository.
+Whether you're commenting on issues, triaging, reviewing, or submitting Pull Requests, all contributions are appreciated. Our goal is to create a lively and inclusive ecosystem of partners, core contributors, and community members that reaches beyond the main pop-cli GitHub repository.
 
 # Tutorials
 * [Installing Pop CLI](https://learn.onpop.io/v/smart-contracts/welcome/installing-pop-cli)
